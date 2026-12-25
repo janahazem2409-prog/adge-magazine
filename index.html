@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>المدن الذكية والحوسبة الطرفية</title>
+
+<style>
+
+* {
+
+  box-sizing: border-box;
+
+}
+
+body {
+
+  margin: 0;
+
+  font-family: Tahoma, Arial;
+
+  background: #f1f5f9;
+
+  color: #1e293b;
+
+  line-height: 1.9;
+
+}
+
+header {
+
+  background: linear-gradient(135deg, #071b3a, #087e8b);
+
+  color: white;
+
+  text-align: center;
+
+  padding: 55px 20px;
+
+}
+
+header h1 {
+
+  font-size: 32px;
+
+}
+
+header p {
+
+  font-size: 18px;
+
+}
+
+nav {
+
+  background: #071b3a;
+
+  padding: 15px;
+
+  text-align: center;
+
+  position: sticky;
+
+  top: 0;
+
+}
+
+nav a {
+
+  color: white;
+
+  text-decoration: none;
+
+  margin: 10px;
+
+  font-size: 15px;
+
+}
+
+section {
+
+  background: white;
+
+  margin: 25px auto;
+
+  padding: 25px;
+
+  width: 90%;
+
+  max-width: 950px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 4px 15px #00000010;
+
+}
+
+h2 {
+
+  color: #087e8b;
+
+}
+
+.card {
+
+  background: #e8f7f8;
+
+  padding: 18px;
+
+  margin: 15px 0;
+
+  border-radius: 12px;
+
+  border-right: 5px solid #087e8b;
+
+}
+
+button {
+
+  background: #087e8b;
+
+  color: white;
+
+  border: none;
+
+  padding: 12px 25px;
+
+  border-radius: 10px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+  margin: 10px;
+
+}
+
+button:hover {
+
+  background: #075b65;
+
+}
+
+.result {
+
+  background: #e0f2fe;
+
+  padding: 18px;
+
+  border-radius: 10px;
+
+  margin-top: 15px;
+
+}
+
+footer {
+
+  background: #071b3a;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 25px;
+
+  margin-top: 30px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🏙️ المدن الذكية والحوسبة الطرفية</h1>
+
+<p>كيف تساعد التكنولوجيا في بناء مدن أكثر ذكاءً وأماناً؟</p>
+
+</header>
+
+<nav>
+
+<a href="#about">المقدمة</a>
+
+<a href="#signals">الإشارات الذكية</a>
+
+<a href="#cars">السيارات الذكية</a>
+
+<a href="#data">معالجة البيانات</a>
+
+<a href="#edge">الحوسبة الطرفية</a>
+
+</nav>
+
+<section id="about">
+
+<h2>ما هي المدن الذكية؟</h2>
+
+<p>
+
+المدن الذكية هي مدن تستخدم التكنولوجيا الحديثة وأجهزة الاستشعار
+
+والإنترنت لجمع البيانات وتحليلها، بهدف تحسين حياة السكان
+
+وتوفير الوقت والطاقة وتقليل الازدحام المروري.
+
+</p>
+
+</section>
+
+<section id="signals">
+
+<h2>🚦 أولاً: الإشارات المرورية الذكية</h2>
+
+<div class="card">
+
+<p>
+
+تستخدم الإشارات الذكية كاميرات وأجهزة استشعار لمراقبة حركة السيارات
+
+على الطرق، وتحديد أماكن الازدحام.
+
+</p>
+
+</div>
+
+<h3>كيف تولّد البيانات؟</h3>
+
+<p>
+
+تجمع الكاميرات وأجهزة الاستشعار معلومات عن عدد السيارات
+
+وسرعتها وكثافة المرور، ثم تُرسل هذه البيانات ليتم تحليلها.
+
+</p>
+
+<h3>كيف تتم معالجتها؟</h3>
+
+<p>
+
+تُحلل البيانات لتحديد مدة الإشارة الخضراء والحمراء،
+
+مما يساعد على تقليل الازدحام وتحسين حركة المرور.
+
+</p>
+
+<button onclick="signalDemo()">جرّبي محاكاة الإشارة الذكية</button>
+
+<div class="result" id="signalResult">
+
+اضغطي على الزر لمشاهدة مثال تفاعلي.
+
+</div>
+
+</section>
+
+<section id="cars">
+
+<h2>🚗 ثانياً: المركبات ذاتية القيادة</h2>
+
+<div class="card">
+
+<p>
+
+هي سيارات تستخدم الكاميرات والرادارات وأجهزة الاستشعار
+
+لفهم الطريق والتعرف على السيارات والمشاة والعوائق.
+
+</p>
+
+</div>
+
+<h3>كيف تولّد البيانات؟</h3>
+
+<p>
+
+تجمع السيارة بيانات مستمرة عن الطريق والإشارات المرورية
+
+والأجسام المحيطة بها من خلال أجهزة الاستشعار والكاميرات.
+
+</p>
+
+<h3>كيف تتم معالجة البيانات؟</h3>
+
+<p>
+
+يتم تحليل المعلومات لمساعدة السيارة على فهم الطريق
+
+وتحديد الاتجاه المناسب واتخاذ قرارات القيادة.
+
+</p>
+
+<button onclick="carDemo()">عرض بيانات السيارة</button>
+
+<div class="result" id="carResult">
+
+اضغطي على الزر لعرض مثال على بيانات السيارة.
+
+</div>
+
+</section>
+
+<section id="data">
+
+<h2>📊 كيف يتم توليد البيانات ومعالجتها؟</h2>
+
+<div class="card">
+
+<strong>1- جمع البيانات:</strong>
+
+<p>من الكاميرات وأجهزة الاستشعار والمركبات.</p>
+
+</div>
+
+<div class="card">
+
+<strong>2- نقل البيانات:</strong>
+
+<p>إرسال المعلومات إلى أنظمة المعالجة.</p>
+
+</div>
+
+<div class="card">
+
+<strong>3- تحليل البيانات:</strong>
+
+<p>استخدام البرامج والأنظمة لفهم المعلومات.</p>
+
+</div>
+
+<div class="card">
+
+<strong>4- اتخاذ القرار:</strong>
+
+<p>استخدام النتائج لتحسين المرور وزيادة الأمان.</p>
+
+</div>
+
+</section>
+
+<section id="edge">
+
+<h2>💻 دور الحوسبة الطرفية</h2>
+
+<p>
+
+تساعد الحوسبة الطرفية في معالجة البيانات بالقرب من المكان
+
+الذي يتم جمعها فيه، بدلاً من إرسال كل البيانات إلى مراكز
+
+بيانات بعيدة.
+
+</p>
+
+<p>ومن أهم فوائدها:</p>
+
+<ul>
+
+<li>سرعة الاستجابة واتخاذ القرارات.</li>
+
+<li>تقليل الوقت اللازم لنقل البيانات.</li>
+
+<li>تحسين كفاءة الإشارات المرورية.</li>
+
+<li>المساعدة في زيادة أمان المركبات ذاتية القيادة.</li>
+
+</ul>
+
+</section>
+
+<section>
+
+<h2>🎯 اختبري معلوماتك</h2>
+
+<p>ما الفائدة الأساسية من الحوسبة الطرفية في المدن الذكية؟</p>
+
+<button onclick="answer(1)">تقليل زمن الاستجابة</button>
+
+<button onclick="answer(2)">زيادة الازدحام</button>
+
+<button onclick="answer(3)">إيقاف جمع البيانات</button>
+
+<div class="result" id="quizResult">
+
+اختاري إجابتك!
+
+</div>
+
+</section>
+
+<footer>
+
+<p>إعداد مشروع عن المدن الذكية والحوسبة الطرفية</p>
+
+<p>التكنولوجيا تصنع مستقبلاً أكثر ذكاءً 🌍</p>
+
+</footer>
+
+<script>
+
+function signalDemo() {
+
+ document.getElementById("signalResult").innerHTML =
+
+ "🚦 تم رصد 35 سيارة في الطريق.<br>" +
+
+ "📊 البيانات تشير إلى وجود ازدحام.<br>" +
+
+ "💡 النظام يقترح زيادة مدة الإشارة الخضراء.";
+
+}
+
+function carDemo() {
+
+ document.getElementById("carResult").innerHTML =
+
+ "📷 الكاميرا: رصد إشارة مرور.<br>" +
+
+ "📡 المستشعرات: اكتشاف جسم أمام السيارة.<br>" +
+
+ "🧠 النظام: تحليل البيانات وتحديد التصرف المناسب.";
+
+}
+
+function answer(choice) {
+
+ let result = document.getElementById("quizResult");
+
+ if(choice === 1) {
+
+   result.innerHTML = "✅ إجابة صحيحة! الحوسبة الطرفية تساعد على سرعة معالجة البيانات والاستجابة.";
+
+ } else {
+
+   result.innerHTML = "❌ حاولي مرة أخرى، فكري في أهمية سرعة معالجة البيانات.";
+
+ }
+
+}
+
+</script>
+
+</body>
+
+</html>
